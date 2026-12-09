@@ -57,9 +57,6 @@ QrAuthenticity/
     Verification/
     Experiments/
     docs/
-QrAuthenticity.Tests/
-    QrAuthenticity.Tests.csproj
-    ...
 QrAuthenticity.Cutted/
     QrAuthenticity.Cutted.csproj
     ...
@@ -138,9 +135,6 @@ bin/
             QrAuthenticity.exe           (один самодостаточный файл, embedded .pdb)
         Release-SingleFile/
             QrAuthenticity.exe           (один самодостаточный файл)
-    QrAuthenticity.Tests/
-        Debug/net10.0-windows/QrAuthenticity.Tests.dll
-        Release/net10.0-windows/QrAuthenticity.Tests.dll
     QrAuthenticity.Cutted.Tests/
         Debug/net10.0-windows/QrAuthenticity.Cutted.Tests.dll
         Release/net10.0-windows/QrAuthenticity.Cutted.Tests.dll
