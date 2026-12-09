@@ -60,9 +60,6 @@ QrAuthenticity/
 QrAuthenticity.Cutted/
     QrAuthenticity.Cutted.csproj
     ...
-QrAuthenticity.Cutted.Tests/
-    QrAuthenticity.Cutted.Tests.csproj
-    ...
 ```
 
 Ниже перечислены классы полного приложения внутри каталога `QrAuthenticity/`.
@@ -135,17 +132,14 @@ bin/
             QrAuthenticity.exe           (один самодостаточный файл, embedded .pdb)
         Release-SingleFile/
             QrAuthenticity.exe           (один самодостаточный файл)
-    QrAuthenticity.Cutted.Tests/
-        Debug/net10.0-windows/QrAuthenticity.Cutted.Tests.dll
-        Release/net10.0-windows/QrAuthenticity.Cutted.Tests.dll
 ```
 
 ### Команды консоли
 
 ```powershell
-# Сборка и запуск тестов в стандартных конфигурациях
-dotnet test QrAuthenticity.sln -c Debug
-dotnet test QrAuthenticity.sln -c Release
+# Сборка в стандартных конфигурациях
+dotnet build QrAuthenticity.sln -c Debug
+dotnet build QrAuthenticity.sln -c Release
 
 # Автономная сборка с папкой app/ и ярлыком-скриптом «Запустить программу.cmd»
 dotnet build QrAuthenticity.sln -c Debug-Standalone
