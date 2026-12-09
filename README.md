@@ -121,14 +121,26 @@ bin/
         Release/net10.0-windows/QrAuthenticity.exe
         Debug-Standalone/
             app/QrAuthenticity.exe       (+ runtime, зависимости и .pdb)
+            app/trusted-keys/trusted_keys.json
             Запустить программу.cmd
+            Инструкция по запуску.txt
+            Материалы для тестов/
         Release-Standalone/
             app/QrAuthenticity.exe       (+ runtime и зависимости)
+            app/trusted-keys/trusted_keys.json
             Запустить программу.cmd
+            Инструкция по запуску.txt
+            Материалы для тестов/
         Debug-SingleFile/
             QrAuthenticity.exe           (один самодостаточный файл, embedded .pdb)
+            trusted-keys/trusted_keys.json
+            Инструкция по запуску.txt
+            Материалы для тестов/
         Release-SingleFile/
             QrAuthenticity.exe           (один самодостаточный файл)
+            trusted-keys/trusted_keys.json
+            Инструкция по запуску.txt
+            Материалы для тестов/
 ```
 
 ### Команды консоли

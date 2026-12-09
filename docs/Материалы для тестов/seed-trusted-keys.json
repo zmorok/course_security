@@ -1,0 +1,9 @@
+[
+  {
+    "Id": 1,
+    "KeyId": "06938C57407D96F3",
+    "Name": "Основной издатель (тестовые материалы)",
+    "AddedAt": "2026-11-19T21:06:20+03:00",
+    "PublicPem": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA9ynZq4Ylk1WgtL3B5t71\nQxsevHCAYas4UvBI7d67GsxsGCSNu1XFLNbpEw41Xh9NaLb0GKsTyr/eBZJG+/bF\nzL2ddYBzCwYqO8SJDRlhfxbwfOsy25n7Vy0O5WNjXsqw8J0Vn2LYbfaFkcW0Z//o\nJ+VEIex68vLnyoZjJeHr6JDUGFcv+n+5VjjLvWOS9fRG3Ts2x39CHnvkMlgvPBc8\nQVwcOGhkRFIaO29e7jkpoSD+AXsyxJuZLg44Itk15fO7oDEwudFyjHZjTmt9hrKs\n3+0/e3u177gokA3mfmp4ykFjtsNTSK0+kiDRjM1DbDL7tBNCC/bzNDNQkdtyIG9k\nSQIDAQAB\n-----END PUBLIC KEY-----"
+  }
+]

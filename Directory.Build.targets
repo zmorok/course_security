@@ -24,11 +24,42 @@
              Properties="Configuration=$(Configuration);Platform=$(Platform);NoBuild=true;SkipSingleFileAfterBuild=true;BuildProjectReferences=false" />
   </Target>
 
+  <Target Name="CopyTestMaterialsToPackage"
+          AfterTargets="Build;Publish"
+          Condition="'$(IsStandaloneAppProject)' == 'true' and ('$(Configuration)' == 'Debug-Standalone' or '$(Configuration)' == 'Release-Standalone' or '$(Configuration)' == 'Debug-SingleFile' or '$(Configuration)' == 'Release-SingleFile') and !$(MSBuildProjectName.EndsWith('_wpftmp')) and '$(DesignTimeBuild)' != 'true'">
+    <PropertyGroup>
+      <_TestMaterialsSourceDir>..\docs\Материалы для тестов\</_TestMaterialsSourceDir>
+      <_PackageRootDir Condition="'$(Configuration)' == 'Debug-Standalone' or '$(Configuration)' == 'Release-Standalone'">$(StandalonePackageDir)</_PackageRootDir>
+      <_PackageRootDir Condition="'$(Configuration)' == 'Debug-SingleFile' or '$(Configuration)' == 'Release-SingleFile'">$(SingleFileFinalDir)</_PackageRootDir>
+      <_TrustedKeysTargetDir Condition="'$(Configuration)' == 'Debug-Standalone' or '$(Configuration)' == 'Release-Standalone'">$(StandalonePackageDir)app\trusted-keys\</_TrustedKeysTargetDir>
+      <_TrustedKeysTargetDir Condition="'$(Configuration)' == 'Debug-SingleFile' or '$(Configuration)' == 'Release-SingleFile'">$(SingleFileFinalDir)trusted-keys\</_TrustedKeysTargetDir>
+    </PropertyGroup>
+    <ItemGroup>
+      <_TestMaterialFiles Include="$(_TestMaterialsSourceDir)**\*"
+                          Exclude="$(_TestMaterialsSourceDir)Инструкция по запуску.txt;$(_TestMaterialsSourceDir)seed-trusted-keys.json" />
+    </ItemGroup>
+    <Copy SourceFiles="@(_TestMaterialFiles)"
+          DestinationFiles="@(_TestMaterialFiles->'$(_PackageRootDir)Материалы для тестов\%(RecursiveDir)%(Filename)%(Extension)')"
+          SkipUnchangedFiles="true"
+          Condition="Exists('$(_TestMaterialsSourceDir)')" />
+    <Copy SourceFiles="$(_TestMaterialsSourceDir)Инструкция по запуску.txt"
+          DestinationFiles="$(_PackageRootDir)Инструкция по запуску.txt"
+          SkipUnchangedFiles="true"
+          Condition="Exists('$(_TestMaterialsSourceDir)Инструкция по запуску.txt')" />
+    <MakeDir Directories="$(_TrustedKeysTargetDir)"
+             Condition="Exists('$(_TestMaterialsSourceDir)seed-trusted-keys.json') and !Exists('$(_TrustedKeysTargetDir)trusted_keys.json')" />
+    <Copy SourceFiles="$(_TestMaterialsSourceDir)seed-trusted-keys.json"
+          DestinationFiles="$(_TrustedKeysTargetDir)trusted_keys.json"
+          Condition="Exists('$(_TestMaterialsSourceDir)seed-trusted-keys.json') and !Exists('$(_TrustedKeysTargetDir)trusted_keys.json')" />
+  </Target>
+
   <Target Name="CleanStandaloneArtifacts"
           AfterTargets="Clean"
           Condition="'$(IsStandaloneAppProject)' == 'true' and !$(MSBuildProjectName.EndsWith('_wpftmp')) and '$(DesignTimeBuild)' != 'true'">
-    <Delete Files="$(StandalonePackageDir)Запустить программу.cmd"
+    <Delete Files="$(StandalonePackageDir)Запустить программу.cmd;$(StandalonePackageDir)Инструкция по запуску.txt"
             Condition="'$(Configuration)' == 'Debug-Standalone' or '$(Configuration)' == 'Release-Standalone'" />
+    <RemoveDir Directories="$(StandalonePackageDir)Материалы для тестов"
+               Condition="'$(Configuration)' == 'Debug-Standalone' or '$(Configuration)' == 'Release-Standalone'" />
     <RemoveDir Directories="$(SingleFileFinalDir)"
                Condition="'$(Configuration)' == 'Debug-SingleFile' or '$(Configuration)' == 'Release-SingleFile'" />
   </Target>
