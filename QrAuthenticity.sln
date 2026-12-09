@@ -5,8 +5,6 @@ VisualStudioVersion = 18.10.12201.205
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QrAuthenticity", "QrAuthenticity\QrAuthenticity.csproj", "{9C555667-D5D0-4B9D-9C1B-B7DB3CC37949}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QrAuthenticity.Cutted", "QrAuthenticity.Cutted\QrAuthenticity.Cutted.csproj", "{47FE5C44-68A0-49A3-AFA2-3BFA20B21A82}"
-EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -65,42 +63,6 @@ Global
 		{9C555667-D5D0-4B9D-9C1B-B7DB3CC37949}.Release-Standalone|x64.Build.0 = Release-Standalone|Any CPU
 		{9C555667-D5D0-4B9D-9C1B-B7DB3CC37949}.Release-Standalone|x86.ActiveCfg = Release-Standalone|Any CPU
 		{9C555667-D5D0-4B9D-9C1B-B7DB3CC37949}.Release-Standalone|x86.Build.0 = Release-Standalone|Any CPU
-		{47FE5C44-68A0-49A3-AFA2-3BFA20B21A82}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{47FE5C44-68A0-49A3-AFA2-3BFA20B21A82}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{47FE5C44-68A0-49A3-AFA2-3BFA20B21A82}.Debug|x64.ActiveCfg = Debug|Any CPU
-		{47FE5C44-68A0-49A3-AFA2-3BFA20B21A82}.Debug|x64.Build.0 = Debug|Any CPU
-		{47FE5C44-68A0-49A3-AFA2-3BFA20B21A82}.Debug|x86.ActiveCfg = Debug|Any CPU
-		{47FE5C44-68A0-49A3-AFA2-3BFA20B21A82}.Debug|x86.Build.0 = Debug|Any CPU
-		{47FE5C44-68A0-49A3-AFA2-3BFA20B21A82}.Debug-SingleFile|Any CPU.ActiveCfg = Debug-SingleFile|Any CPU
-		{47FE5C44-68A0-49A3-AFA2-3BFA20B21A82}.Debug-SingleFile|Any CPU.Build.0 = Debug-SingleFile|Any CPU
-		{47FE5C44-68A0-49A3-AFA2-3BFA20B21A82}.Debug-SingleFile|x64.ActiveCfg = Debug-SingleFile|Any CPU
-		{47FE5C44-68A0-49A3-AFA2-3BFA20B21A82}.Debug-SingleFile|x64.Build.0 = Debug-SingleFile|Any CPU
-		{47FE5C44-68A0-49A3-AFA2-3BFA20B21A82}.Debug-SingleFile|x86.ActiveCfg = Debug-SingleFile|Any CPU
-		{47FE5C44-68A0-49A3-AFA2-3BFA20B21A82}.Debug-SingleFile|x86.Build.0 = Debug-SingleFile|Any CPU
-		{47FE5C44-68A0-49A3-AFA2-3BFA20B21A82}.Debug-Standalone|Any CPU.ActiveCfg = Debug-Standalone|Any CPU
-		{47FE5C44-68A0-49A3-AFA2-3BFA20B21A82}.Debug-Standalone|Any CPU.Build.0 = Debug-Standalone|Any CPU
-		{47FE5C44-68A0-49A3-AFA2-3BFA20B21A82}.Debug-Standalone|x64.ActiveCfg = Debug-Standalone|Any CPU
-		{47FE5C44-68A0-49A3-AFA2-3BFA20B21A82}.Debug-Standalone|x64.Build.0 = Debug-Standalone|Any CPU
-		{47FE5C44-68A0-49A3-AFA2-3BFA20B21A82}.Debug-Standalone|x86.ActiveCfg = Debug-Standalone|Any CPU
-		{47FE5C44-68A0-49A3-AFA2-3BFA20B21A82}.Debug-Standalone|x86.Build.0 = Debug-Standalone|Any CPU
-		{47FE5C44-68A0-49A3-AFA2-3BFA20B21A82}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{47FE5C44-68A0-49A3-AFA2-3BFA20B21A82}.Release|Any CPU.Build.0 = Release|Any CPU
-		{47FE5C44-68A0-49A3-AFA2-3BFA20B21A82}.Release|x64.ActiveCfg = Release|Any CPU
-		{47FE5C44-68A0-49A3-AFA2-3BFA20B21A82}.Release|x64.Build.0 = Release|Any CPU
-		{47FE5C44-68A0-49A3-AFA2-3BFA20B21A82}.Release|x86.ActiveCfg = Release|Any CPU
-		{47FE5C44-68A0-49A3-AFA2-3BFA20B21A82}.Release|x86.Build.0 = Release|Any CPU
-		{47FE5C44-68A0-49A3-AFA2-3BFA20B21A82}.Release-SingleFile|Any CPU.ActiveCfg = Release-SingleFile|Any CPU
-		{47FE5C44-68A0-49A3-AFA2-3BFA20B21A82}.Release-SingleFile|Any CPU.Build.0 = Release-SingleFile|Any CPU
-		{47FE5C44-68A0-49A3-AFA2-3BFA20B21A82}.Release-SingleFile|x64.ActiveCfg = Release-SingleFile|Any CPU
-		{47FE5C44-68A0-49A3-AFA2-3BFA20B21A82}.Release-SingleFile|x64.Build.0 = Release-SingleFile|Any CPU
-		{47FE5C44-68A0-49A3-AFA2-3BFA20B21A82}.Release-SingleFile|x86.ActiveCfg = Release-SingleFile|Any CPU
-		{47FE5C44-68A0-49A3-AFA2-3BFA20B21A82}.Release-SingleFile|x86.Build.0 = Release-SingleFile|Any CPU
-		{47FE5C44-68A0-49A3-AFA2-3BFA20B21A82}.Release-Standalone|Any CPU.ActiveCfg = Release-Standalone|Any CPU
-		{47FE5C44-68A0-49A3-AFA2-3BFA20B21A82}.Release-Standalone|Any CPU.Build.0 = Release-Standalone|Any CPU
-		{47FE5C44-68A0-49A3-AFA2-3BFA20B21A82}.Release-Standalone|x64.ActiveCfg = Release-Standalone|Any CPU
-		{47FE5C44-68A0-49A3-AFA2-3BFA20B21A82}.Release-Standalone|x64.Build.0 = Release-Standalone|Any CPU
-		{47FE5C44-68A0-49A3-AFA2-3BFA20B21A82}.Release-Standalone|x86.ActiveCfg = Release-Standalone|Any CPU
-		{47FE5C44-68A0-49A3-AFA2-3BFA20B21A82}.Release-Standalone|x86.Build.0 = Release-Standalone|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

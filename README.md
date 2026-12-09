@@ -40,7 +40,7 @@
 
 ## 3. Структура проекта
 
-В корне репозитория находится решение, а каждый проект размещен в отдельном каталоге:
+В корне репозитория находится решение и каталог основного проекта:
 
 ```text
 QrAuthenticity.sln
@@ -57,12 +57,9 @@ QrAuthenticity/
     Verification/
     Experiments/
     docs/
-QrAuthenticity.Cutted/
-    QrAuthenticity.Cutted.csproj
-    ...
 ```
 
-Ниже перечислены классы полного приложения внутри каталога `QrAuthenticity/`.
+Ниже перечислены классы приложения внутри каталога `QrAuthenticity/`.
 
 - `Cryptography/`
   - `KeyManager.cs` – генерация пар RSA-2048/3072, экспорт/импорт в PEM, расчет Key ID.
@@ -119,7 +116,7 @@ QrAuthenticity.Cutted/
 
 ```text
 bin/
-    QrAuthenticity/                      (и аналогично QrAuthenticity.Cutted/)
+    QrAuthenticity/
         Debug/net10.0-windows/QrAuthenticity.exe
         Release/net10.0-windows/QrAuthenticity.exe
         Debug-Standalone/
